@@ -1,5 +1,5 @@
 Welcome to the Mailchimp-API-3.0-PHP wiki!
 
-Considerations
+[Considerations](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Considerations)
 
 Roadmap
