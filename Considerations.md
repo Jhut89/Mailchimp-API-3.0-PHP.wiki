@@ -4,7 +4,7 @@ This library is meant to make life easier for those developing around the MailCh
 
 ## Code Standard
 
-The intention for this library is to become compliant with the [PSR2](http://www.php-fig.org/psr/psr-2/) standard. While it is currently a long way off from this it is on the roadmap, and I will be making incremental changes towards this standard. Please make sure that all pull requests are in line with this standard.
+The intention for this library is to become compliant with the [PSR2](http://www.php-fig.org/psr/psr-2/) standard. While it is currently a long way off from this it is on the roadmap, and I will be making incremental changes towards this standard. Please make sure that all pull requests are as close as possible to being in line with this standard.
 
 ## Twitter Lead Generation Cards
 
