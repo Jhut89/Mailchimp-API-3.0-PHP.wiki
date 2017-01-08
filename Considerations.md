@@ -1,6 +1,6 @@
 # Considerations
 
-This library is meant to make life easier for those developing around the MailChimp API. If it's not doing that, then something is wrong. Please open an issue should you find ay problems using this library. Understand though that as I write this I am the only current contributor to this codebase, and it is going to be a lot to upkeep. Thats where you smart people come in! ;) Please consider becoming a contributor by forking and making a pull request for any fixes or or new content you would like to see added.
+This library is meant to make life easier for those developing around the MailChimp API. If it's not doing that, then something is wrong. Please open an issue should you find any problems using this library. Understand though that as I write this I am the only current contributor to this codebase, and it is going to be a lot to upkeep. Thats where you smart people come in! ;) Please consider becoming a contributor by forking and making a pull request for any fixes or or new content you would like to see added.
 
 ## Code Standard
 
