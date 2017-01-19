@@ -3,6 +3,8 @@
 ##Better Implementation of jsondecode()
 Find a better way to use `jsondecode()` in the curl functions in `mailchimpRoot.php`. Current setup poses problems if anything other than valid JSON is returned as `jsondecode()` will return `null`.
 
+coming 2.0.01
+
 ##Refactor Verbs
 Current design has parent::POST($some_input) then child::POST($some_input, $some_other_input). PHP does not like this and gives a warning. Like:
 
