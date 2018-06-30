@@ -1,20 +1,20 @@
-#To-Do
+# To-Do
 
-##Better Implementation of jsondecode()
-~~Find a better way to use `jsondecode()` in the curl functions in `mailchimpRoot.php`. Current setup poses problems if anything other than valid JSON is returned as `jsondecode()` will return `null`.~~
+## 1
+__Refactor some functionality out of `mailchimp`.__
 
-~~coming 2.0.01~~
+There is a lot of functionality in the `mailchimp` class that is inherited by its extensions that it might make since to move into a trait. One thought is to abstract functionality surrounding the concept of an "endpoint".
 
-##Refactor Verbs
-~~Current design has parent::POST($some_input) then child::POST($some_input, $some_other_input). PHP does not like this and gives a warning. Like:~~
+Deliverable: A trait used by classes that wrap the concept of an endpoint.
 
-~~`Backtrace from warning 'Declaration of Lists_Members::POST() should be compatible with Lists::POST($name, $reminder, $emailtype, $company, $address_street, $address_street2, $address_city, $address_state, $address_zip, $country, $from_name, $from_email, $subject, $language, $optional_parameters = Array)' at \mailchimp-api-3-0-php\lists\members\listsMembersRoot.php 129:`~~
+## 2 
+__What tests do we care about?__
 
-~~I am considering refactoring all verbs to be contained in the `MailChimp` class and use instances of each child as definitions for what inputs are appropriate. More to come on this.~~
+Its a short question but it has large implications on how the project can grow. Let make a list of what in this project is testable.
 
-##Add Verify_SSL feature
-~~coming v2.0.01~~
+Deliverable: A list of testable items in the project.
 
-##Add debug feature
-~~coming v2.0.01~~
+## 3 
+__Update library with new endpoints and functionality.__
 
+This library is only up to date with the **2/23/2017** entry of the mailchimp API [changelog](http://developer.mailchimp.com/documentation/mailchimp/guides/changelog/). The library needs updating for all functionality added after that entry.
