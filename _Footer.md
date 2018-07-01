@@ -1,0 +1,1 @@
+This Projects Trello Board: https://trello.com/b/N5DRSTgL/mailchimp-api-30-sdk
