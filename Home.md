@@ -10,7 +10,7 @@
 - [Contributing]()
 ## What Is This Thing?
 
-This library is meant to be a full functional object oriented SDK for MailChimp written in PHP. There should ideally be a 1-to-1 relationship with MailChimp's API and this library's functionality. That said I don't have all the time in the world to devote to this library and things might lag a little bit on this end when MailChimp publishes new endpoints.
+This library is meant to be a fully functional object oriented SDK for MailChimp written in PHP. There should ideally be a 1-to-1 relationship with MailChimp's API and this library's functionality. That said I don't have all the time in the world to devote to this library and things might lag a little bit on this end when MailChimp publishes new endpoints.
 
 I say this a lot but you are welcome (in fact, encouraged) to fork and open a PR. As of version 3 of this library there is a fully functioning CI process that can help you with tests and code style standards.The shortest distance between you and a new feature is to contribute! :smiley_cat: 
 
