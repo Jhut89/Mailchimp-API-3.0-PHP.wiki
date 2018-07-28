@@ -1,6 +1,7 @@
 # Mailchimp-API-3.0-PHP 
 
 - [Making a Request]()
+    - [The `MailchimpRequest` Class]()
     - [Get Requests]()
     - [Post Requests]()
     - [Patch Requests]()
