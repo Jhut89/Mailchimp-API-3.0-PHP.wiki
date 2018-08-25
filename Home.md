@@ -1,5 +1,5 @@
 # Mailchimp-API-3.0-PHP
-- [Making a Request]()
+- [Making a Request](https://github.com/Jhut89/Mailchimp-API-3.0-PHP#constructing-a-request)
     - [Get Requests]()
     - [Post Requests]()
     - [Patch Requests]()
