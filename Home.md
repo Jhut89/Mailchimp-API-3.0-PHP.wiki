@@ -7,7 +7,7 @@
     - [Delete Requests]()
 - [Advanced Usage]()
 - [Settings]()
-- [Testing Locally]()
+- [Testing Locally](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Testing-Locally)
 - [Contributing]()
 ## What Is This Thing?
 
