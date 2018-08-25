@@ -1,6 +1,6 @@
 # Testing Locally
 
-A great way for us to keep this project running and limit the number of bugs is through testing. This project runs a `travis-ci` build for every pull request made against master. That build runs a suit of test as well as a linter. If you are contributing to this repository you should try and write a test around your change in order to codify the behavior your are expecting from your change. In order to run either the linter or unit tests you will need to install the `require-dev` dependencies for this project. This is traditionally done through the `composer update` command.
+A great way for us to keep this project running and limit the number of bugs is through testing. This project runs a `travis-ci` build for every pull request made against master. That build runs a suit of unit tests as well as a linter. If you are contributing to this repository you should try and write a test around your change in order to codify the behavior your are expecting. In order to run either the linter or unit tests you will need to install the `require-dev` dependencies for this project. This is traditionally done through the `composer update` command.
 
 ## Unit Tests
 
