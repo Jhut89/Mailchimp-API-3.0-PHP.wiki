@@ -5,7 +5,7 @@
     - [Patch & Put Requests](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Patch-&-Put-Requests)
     - [Delete Requests](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Delete-Requests)
 - [Handling a Response](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Handling-A-Response)
-- [Callbacks]()
+- [Callbacks](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Callbacks)
 - [Testing Locally](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Testing-Locally)
 - [Contributing]()
 ## What Is This Thing?
