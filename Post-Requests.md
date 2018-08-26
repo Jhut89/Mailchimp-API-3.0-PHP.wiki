@@ -1,4 +1,4 @@
-# Post Requests
+![](https://drive.google.com/file/d/1H3FJnFo4G4iw5EeP4EaIQmoHCeNTuaoI/view?usp=sharing)# Post Requests
 When you want to send data to MailChimp, or make a new record of something in MailChimp you will want to send a `POST` request. This can be done through this library by calling the `post()` method on any instance of the `ApiResounce` class.
 
 The post method takes in a single argument being the `JSON` serialize-able parameters you wish to send to MailChimp. Typically this is going to be an array of key-value pairs, but any serialize-able object will work. You can send whatever parameters you would like with a request but it should be note that some of MailChimps endpoints require specific parameters to be in a request in order for it to be successful. You should always be sure you are send all the required parameters for the resource you are posting. 
@@ -22,3 +22,4 @@ From the above call we can derive which list is the one we want and from there i
 
 We can see from the documentation that the endpoint that we are posting to has two required parameters being `email_address` and `status`:
 
+<img src="https://drive.google.com/file/d/1H3FJnFo4G4iw5EeP4EaIQmoHCeNTuaoI/view?usp=sharing" /> 
