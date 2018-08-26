@@ -88,7 +88,7 @@ $put_response = $mailchimp
                     ->lists($list_id)
                     ->members("hutch@exampledomain.com")
                     ->put($put_params);
-
+```
 If our request is successful we should see a response body from MailChimp that looks similar to:
 ```json
 {
