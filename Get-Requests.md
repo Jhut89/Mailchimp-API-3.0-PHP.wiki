@@ -71,7 +71,7 @@ $response = $mailchimp
             ->products()
             ->get(["count" => 30]);
 ```
-That will return us all 30 products associated with our store. It should be said that for very large collections its probably best to paginate your request using a combination of the `count` and `offset` parameters. 
+That will return us all 30 products associated with our store. It should be said that for very large collections its probably best to paginate your requests using a combination of the `count` and `offset` parameters. 
 
 Once we have all of our products we can then derive what the id is for the product we are looking for is and can then retrieve its instance by calling:
 ```php
