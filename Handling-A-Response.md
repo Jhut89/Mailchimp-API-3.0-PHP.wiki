@@ -53,5 +53,5 @@ $id = $account->account_id;
 ```
 Alternatively the `deserialize()` method takes an argument to deserialize your MailChimp response to arrays. This is done by calling `deserialize(true)`. Should you choose this option you would then reach into your response like this:
 ```php
-$id = $account[account_id];
+$id = $account["account_id"];
 ```
