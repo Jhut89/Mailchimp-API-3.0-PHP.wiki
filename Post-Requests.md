@@ -23,3 +23,61 @@ From the above call we can derive which list is the one we want and from there i
 We can see from the documentation that the endpoint that we are posting to has two required parameters being `email_address` and `status`:
 
 <img src="https://lh3.googleusercontent.com/M1YuqyWOZ79PoE1_Xt3_lVY8qvoleyqdt6AvxP1cqH6YslBLNepacV5DOviXX5lc8rFI-SOmzyZKxGtsHNBb=w1272-h1330" /> 
+
+Because of this we now know to structure our code like this:
+```php
+$params = [
+    "email_address" => "urist.mcvankab+3@freddiesjokes.com",
+    "status" => "subscribed"
+]
+
+$post_response = $mailchimp
+                    ->lists($list_id)
+                    ->members()
+                    ->post($params);
+```
+Assuming a successful request we should see a request body returned from MailChimp that looks like this:
+```json
+{
+  "id": "852aaa9532cb36adfb5e9fef7a4206a9",
+  "email_address": "urist.mcvankab+3@freddiesjokes.com",
+  "unique_email_id": "fab20fa03d",
+  "email_type": "html",
+  "status": "subscribed",
+  "status_if_new": "",
+  "merge_fields": {
+    "FNAME": "",
+    "LNAME": ""
+  },
+  "interests": {
+    "9143cf3bd1": false,
+    "3a2a927344": false,
+    "f9c8f5f0ff": false,
+    "f231b09abc": false,
+    "bd6e66465f": false
+  },
+  "stats": {
+    "avg_open_rate": 0,
+    "avg_click_rate": 0
+  },
+  "ip_signup": "",
+  "timestamp_signup": "",
+  "ip_opt": "198.2.191.34",
+  "timestamp_opt": "2015-09-16 19:24:29",
+  "member_rating": 2,
+  "last_changed": "2015-09-16 19:24:29",
+  "language": "",
+  "vip": false,
+  "email_client": "",
+  "location": {
+    "latitude": 0,
+    "longitude": 0,
+    "gmtoff": 0,
+    "dstoff": 0,
+    "country_code": "",
+    "timezone": ""
+  },
+  "list_id": "57afe96172",
+  "_links": [...]
+}
+```
