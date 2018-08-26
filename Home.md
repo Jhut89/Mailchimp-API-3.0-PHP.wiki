@@ -3,7 +3,7 @@
     - [Get Requests](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Get-Requests)
     - [Post Requests](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Post-Requests)
     - [Patch & Put Requests](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Patch-&-Put-Requests)
-    - [Delete Requests]()
+    - [Delete Requests](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Delete-Requests)
 - [Handling a Response](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Handling-A-Response)
 - [Callbacks]()
 - [Testing Locally](https://github.com/Jhut89/Mailchimp-API-3.0-PHP/wiki/Testing-Locally)
