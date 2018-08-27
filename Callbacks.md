@@ -4,7 +4,7 @@ Callbacks (within the context of this library) are functions to be executed upon
 > The PHP definition of a `callable` can be found in this documentation: http://php.net/manual/en/language.types.callable.php
 
 ## Success Callbacks
-A success callback is a function that will be executed once a response from MailChimp has been has been evaluated as being a "successful" response. In this context that means that the response contained a http code within the `200` range. When this library recieves a response from the MailChimp API it decides weather its a success response or a failure response and returns either a `SuccessResponse` or `FailureResponse` object. The callbacks for each are executed in these class constructors. Assuming we have a valid instance of the `Mailchimp` class we can set a success callback like this:
+A success callback is a function that will be executed once a response from MailChimp has been evaluated as being a "successful" response. In this context that means that the response contained a http code within the `200` range. When this library receives a response from the MailChimp API it decides weather its a success response or a failure response and returns either a `SuccessResponse` or `FailureResponse` object. The callbacks for each are executed in these class constructors. Assuming we have a valid instance of the `Mailchimp` class we can set a success callback like this:
 ```php
 $func = function () {
     print " The callback was executed";
