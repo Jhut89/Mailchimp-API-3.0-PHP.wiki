@@ -1,5 +1,5 @@
 # Callbacks
-Callbacks (within the context of this library) are functions to be executed upon the completion of a request. There are two kinds of callbacks that can be set, `Success Callbacks` and `Failure Callbacks`. In both cases when setting a callback they must fulfill the PHP definition of a `callable`. It is important to note that he callbacks set on the request object do not persist from one request to the next. Once a request is executed the entire request object will be reset and both the success and failure callbacks will be reset with it.
+Callbacks (within the context of this library) are functions to be executed upon the completion of a request. There are two kinds of callbacks that can be set, `Success Callbacks` and `Failure Callbacks`. In both cases when setting a callback they must fulfill the PHP definition of a `callable`. It is important to note that the callbacks set on the request object do not persist from one request to the next. Once a request is executed the entire request object will be reset and both the success and failure callbacks will be reset with it.
 
 > The PHP definition of a `callable` can be found in this documentation: http://php.net/manual/en/language.types.callable.php
 
