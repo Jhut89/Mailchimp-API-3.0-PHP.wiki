@@ -1,5 +1,5 @@
 # Handling A Response From MailChimp
-This library acts as a go between for your program and MailChimp's API, it acts in order to make understanding and using MailChimps API more simple. One way it does this is by providing ways to interface with the responses you get from MailChimps API. When MailChimp response to a request this library parses that response and populate an instance of a `MailchimpResponse` object. This class allows you to act on a requests response by giving you a set of `getters` and `setters` for each part of the response Recieved from MailChimp. let say we made a get request against the root endpoint of the MailChimp API like this:
+This library acts as a go between for your program and MailChimp's API, it acts in order to make understanding and using MailChimps API more simple. One way it does this is by providing ways to interface with the responses you get from the MailChimp API. When MailChimp responds to a request this library parses that response and populates an instance of a `MailchimpResponse` object. This class allows you to act on a requests response by giving you a set of `getters` and `setters` for each part of the response received from MailChimp. Lets say we made a get request against the root endpoint of the MailChimp API like this:
 ```php
 $mailchimp->account()->get();
 ```
