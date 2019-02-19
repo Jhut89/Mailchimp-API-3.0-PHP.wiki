@@ -47,7 +47,7 @@ If we want to be able to reach into the response body and act on its contents in
 ```php
 $account = $response->deserialize();
 ```
-We can now reach into our response using PHP object notation. So if I wanted the account id for this account I can now call:
+We can now reach into our response using PHP arrow operator. So if I wanted the account id for this account I can now call:
 ```php
 $id = $account->account_id;
 ```
