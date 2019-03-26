@@ -35,7 +35,7 @@ Connection: keep-alive
   "_links": [...]
 }
 ```
-However this library will recive this response and break it down into a much more digestible instance of a `MailchimpResponse`. So what can we do with our response? Here are a list of methods we can use to derive information from our response object:
+However this library will receive this response and break it down into a much more digestible instance of a `MailchimpResponse`. So what can we do with our response? Here are a list of methods we can use to derive information from our response object:
 ```php
 $response->getHeaders() // returns a map of the headers received with the response
 $response->getHttpCode() // returns the HTTP code sent with the response
