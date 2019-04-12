@@ -17,7 +17,6 @@ I say this a lot but you are welcome (in fact, encouraged) to fork and open a PR
 ## Why PHP?
 
 1) I know PHP. :elephant: :dash: 
-2) I was inspired by this MailChimp blog post: https://blog.mailchimp.com/ewww-you-use-php/
 3) I believe PHP can be just as pretty as many more strictly typed languages.
 
 ## Other Languages?
