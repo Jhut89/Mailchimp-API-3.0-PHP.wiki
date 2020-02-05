@@ -4,10 +4,10 @@ Callbacks (within the context of this library) are functions to be executed upon
 > The PHP definition of a `callable` can be found in this documentation: http://php.net/manual/en/language.types.callable.php
 
 ## Success Callbacks
-A success callback is a function that will be executed once a response from MailChimp has been evaluated as being a "successful" response. In this context that means that the response contained a http code within the `200` range. When this library receives a response from the MailChimp API it decides weather its a success response or a failure response and returns either a `SuccessResponse` or `FailureResponse` object. Both of which are instances of a `MailchimpResponse`. The callbacks for each are executed in their respective class constructors. Assuming we have a valid instance of the `Mailchimp` class we can set a success callback like this:
+A success callback is a function that will be executed once a response from MailChimp has been evaluated as being a "successful" response. In this context, that means that the response contained an HTTP code within the `200` range. When this library receives a response from the MailChimp API it decides whether its a success response or a failure response and returns either a `SuccessResponse` or `FailureResponse` object. Both of which are instances of a `MailchimpResponse`. The callbacks for each are executed in their respective class constructors. Assuming we have a valid instance of the `Mailchimp` class we can set a success callback like this:
 ```php
-$func = function () {
-    print " The callback was executed";
+$func = function (MailchimpResponse $response) {
+    print $response->getHttpCode();
 };
 
 $mailchimp->request->setSuccessCallback($func);
@@ -18,13 +18,13 @@ $mailchimp
     ->account
     ->get();
 
-//Outputs: The callback was executed
+//Outputs: 200
 ```
 ## Failure Callbacks
-A failure callback is executed when a requests response is interpreted as a failure response. This means that the HTTP code for this response was outside of the `200` range. An example of this might be attempting to retrieve a resource that does not exist (which would typically return a `404`). We can set a failure callback like this:
+A failure callback is executed when a response is interpreted as a failure response. This means that the HTTP code for this response was outside of the `200` range. An example of this might be attempting to retrieve a resource that does not exist (which would typically return a `404`). We can set a failure callback like this:
 ```php
-$func = function () {
-    print " The callback was executed";
+$func = function (MailchimpResponse $repsponse) {
+    print $response->getHttpCode();
 };
 
 $mailchimp->request->setFailureCallback($func);
@@ -35,5 +35,7 @@ $mailchimp
     ->lists("not list id")
     ->get();
 
-//Outputs: The callback was executed
+//Outputs: 404
 ```
+
+In the case of a `SuccessResponse` or a `FailureResponse`, the first and only argument given to your callback will be an instance of the response object itself as shown in the above examples.
