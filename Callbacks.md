@@ -23,7 +23,7 @@ $mailchimp
 ## Failure Callbacks
 A failure callback is executed when a response is interpreted as a failure response. This means that the HTTP code for this response was outside of the `200` range. An example of this might be attempting to retrieve a resource that does not exist (which would typically return a `404`). We can set a failure callback like this:
 ```php
-$func = function (MailchimpResponse $repsponse) {
+$func = function (MailchimpResponse $response) {
     print $response->getHttpCode();
 };
 
