@@ -40,7 +40,7 @@ However this library will receive this response and break it down into a much mo
 $response->getHeaders() // returns a map of the headers received with the response
 $response->getHttpCode() // returns the HTTP code sent with the response
 $response->getBody() // returns the response body as a string
-$response->wasSuccessful() // returns true if the http code is in the 200 range
+$response->wasSuccess() // returns true if the http code is in the 200 range
 $response->wasFailure() // returns true if the http code was outside of the 200 range
 ```
 If we want to be able to reach into the response body and act on its contents in PHP, we will need to deserialize its contents. This can be achieved by calling the following on our response:
